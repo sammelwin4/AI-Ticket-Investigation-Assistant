@@ -1,0 +1,29 @@
+[
+  {
+    "ticket_id": "INC1001",
+    "title": "Customer cannot login",
+    "description": "User receives HTTP 401 Unauthorized. Authentication service timeout observed. Multiple retry attempts failed.",
+    "severity": "SEV-2",
+    "status": "Open",
+    "assigned_group": "Identity Support",
+    "labels": ["Authentication", "Login"]
+  },
+  {
+    "ticket_id": "INC1002",
+    "title": "Payment service unavailable",
+    "description": "Customer receives HTTP 503 Service Unavailable. Database connection timeout detected.",
+    "severity": "SEV-1",
+    "status": "In Progress",
+    "assigned_group": "Payments Team",
+    "labels": ["Payment", "Database"]
+  },
+  {
+    "ticket_id": "INC1003",
+    "title": "Website loading slowly",
+    "description": "High response time observed. Network latency exceeded threshold.",
+    "severity": "SEV-3",
+    "status": "Open",
+    "assigned_group": "Infrastructure Team",
+    "labels": ["Network", "Performance"]
+  }
+]
