@@ -1,0 +1,85 @@
+{
+  "Authentication": {
+    "team": "Identity Support",
+    "severity": "SEV-2",
+    "root_cause": "Authentication service timeout",
+    "confidence": "95%",
+    "impact": "Users are unable to log in",
+    "next_action": "Verify authentication service and review authentication logs.",
+    "actions": [
+      "Verify authentication service health",
+      "Check user credentials",
+      "Review authentication logs"
+    ]
+  },
+
+  "Payment": {
+    "team": "Payments Team",
+    "severity": "SEV-1",
+    "root_cause": "Payment gateway unavailable",
+    "confidence": "94%",
+    "impact": "Customers cannot complete payments",
+    "next_action": "Check payment gateway and billing service.",
+    "actions": [
+      "Verify payment gateway",
+      "Check transaction logs",
+      "Review billing service"
+    ]
+  },
+
+  "Database": {
+    "team": "Database Team",
+    "severity": "SEV-2",
+    "root_cause": "Database connection failure",
+    "confidence": "92%",
+    "impact": "Application cannot access required data",
+    "next_action": "Check database connectivity and slow queries.",
+    "actions": [
+      "Verify database availability",
+      "Review slow query logs",
+      "Check connection pool"
+    ]
+  },
+
+  "Network": {
+    "team": "Network Operations",
+    "severity": "SEV-2",
+    "root_cause": "High network latency",
+    "confidence": "90%",
+    "impact": "Services experience slow responses",
+    "next_action": "Review network metrics and DNS configuration.",
+    "actions": [
+      "Check DNS",
+      "Review firewall rules",
+      "Analyze network latency"
+    ]
+  },
+
+  "API": {
+    "team": "API Platform",
+    "severity": "SEV-2",
+    "root_cause": "Downstream API unavailable",
+    "confidence": "91%",
+    "impact": "API requests are failing",
+    "next_action": "Verify downstream API health.",
+    "actions": [
+      "Review API logs",
+      "Check API health endpoint",
+      "Restart API service"
+    ]
+  },
+
+  "General": {
+    "team": "Service Desk",
+    "severity": "SEV-3",
+    "root_cause": "Unknown issue",
+    "confidence": "70%",
+    "impact": "Further investigation required",
+    "next_action": "Collect additional logs and escalate.",
+    "actions": [
+      "Collect logs",
+      "Investigate manually",
+      "Escalate if unresolved"
+    ]
+  }
+}

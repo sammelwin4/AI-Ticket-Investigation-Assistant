@@ -1,5 +1,25 @@
+# Python
 __pycache__/
-*.pyc
-logs/
-reports/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code
 .vscode/
+
+# Logs
+*.log
+
+# Generated reports
+reports/*.txt
+
+# Investigation history
+data/history.json
+
+# OS files
+Thumbs.db
+.DS_Store
